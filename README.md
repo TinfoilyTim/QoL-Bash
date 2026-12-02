@@ -14,3 +14,12 @@ Requires inotify-tools installed
 Basic script that creates a symlink copy of a goverlay config with all spaces removed. This was to fix a launcher not properly parsing spaces in launch arguments.
 
 Requires inotify-tools installed
+
+### Fast cloud share
+Allows you to quickly upload a file with a simple command to a cloud storage service of your choice and copies the link directly to your clipboard as well as output it to the terminal for you to share. 
+
+Requires rclone installed with a remote configured. "mega" can be changed into any remote and function/command name.
+
+commands:
+    mega path/to/file - uploads file to configured remote and directory (provider mega, to /uploads - default)
+    mega links - displays all uploads and their respective links
