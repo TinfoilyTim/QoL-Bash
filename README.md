@@ -21,5 +21,6 @@ Allows you to quickly upload a file with a simple command to a cloud storage ser
 Requires rclone installed with a remote configured. "mega" can be changed into any remote and function/command name.
 
 commands:
-    mega path/to/file - uploads file to configured remote and directory (provider mega, to /uploads - default)
-    mega links - displays all uploads and their respective links
+mega path/to/file - uploads file to configured remote and directory (provider mega, to /uploads - default)
+
+mega links - displays all uploads and their respective links
